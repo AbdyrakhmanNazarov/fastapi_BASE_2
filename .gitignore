@@ -1,0 +1,63 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальное окружение
+venv/
+env/
+.env/
+
+# IDE / редакторы
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Логи
+*.log
+
+# Базы данных
+*.sqlite3
+*.db
+
+# Файлы миграций (если Django нет, можно удалить)
+#migrations/
+
+# Файлы пакетов
+*.egg
+*.egg-info/
+dist/
+build/
+*.wheel
+
+# Секретные файлы и настройки
+.env
+config.yaml
+settings.yaml
+
+# PyInstaller
+*.spec
+dist/
+build/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+
+# Pytest
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Cython
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Docker
+docker-compose.override.yml
